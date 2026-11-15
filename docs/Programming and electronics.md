@@ -115,17 +115,36 @@ Team Casuals |  Hasith Perera
 ---
 # Internal Gyro
 
+- docs[ here](https://docs.arduino.cc/tutorials/nano-33-iot/imu-accelerometer/)
+- [ ] MQTT data send 
+	- [ ] plotting on android
+	- [ ] save data in python
+
+
 ![bg left contain](res/Pasted%20image%2020261114143746.png)
 
-- These are the directions
+---
+## MQTT data rates
+
+- [x] MQTT spy plotting and recieve ✅ 2026-11-14
+	- Check the max supported data rate and packet loss compared to UDP
+	- 100 data points were sent in `~120 ms`
+
+![](res/Pasted%20image%2020261114231226.png)
+
 ---
 # Gyro todo
 
 - [ ] Basic data read
 - [ ] Avg and data send 
 - [ ] Data request packet
-	- [ ] 
 
+---
+# Current sensor 
+
+- Basics info: https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ina260-current-voltage-power-sensor-breakout.pdf
+	- [ ] current readings during drop mode
+	- [ ] apply a feedback in the drop mode to reduce speed to maintain a low current
 ----
 # Tangent - Docker install on Mac
 
@@ -137,4 +156,7 @@ Team Casuals |  Hasith Perera
 		- Talk to IT to add an exception to 1883
 - Pending
 	- Run it on a Pi or use my linux PC to test it
+	- [x] I can run `mosquitto`  on termux on my android ✅ 2026-11-14
+		- [ ] Need to test data rates
+		- [ ] test with an increasing counter, simulating the rotating encoder
 ---
