@@ -32,7 +32,19 @@ theme: neobeam-neonbeam
 ---
 
 ## Todo
-- [ ] Redesign Motor holder #David 
-	- [ ] Print PLA test design by 📅 2026-11-13  #Hasith 
-- [ ] Figure out the PCB mounting
+- [x] Redesign Motor holder #Justin ✅ 2026-11-15
+	- [x] Print PLA test design by #Hasith 📅 2026-11-13 ✅ 2026-11-15
+- [x] Figure out the PCB mounting ✅ 2026-11-15
 - [ ] end cap has issues; either redesign or use glue etc
+
+---
+# Nov 15
+## Mechanical Progress
+- redesigned pcb cover
+	- Fixed clearance issues to account for pcb 6 pin power connector height
+	- Filled in unnecessary holes/spaces
+	- Added columns/vertical extrusions to hold pcb and housing in place
+
+![bg right contain](res/Pasted%20image%2020261115154156.png)
+
+---

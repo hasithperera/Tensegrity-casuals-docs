@@ -13,28 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Programming and electronics.md",
+                "file": "docs/Mechanical design and notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Programming and electronics"
-            }
-          }
-        ]
-      },
-      {
-        "id": "51db7fa71a9ceced",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "a366ceee3442bcbe",
-            "type": "leaf",
-            "state": {
-              "type": "marp-preview-view",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Deck Preview"
+              "title": "Mechanical design and notes"
             }
           }
         ]
@@ -201,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 596.02734375
+    "width": 368.83331298828125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -216,20 +200,22 @@
       "marp-slides:Show Slide Preview": false
     }
   },
-  "active": "ba4b40f560dfddfc",
+  "active": "58467bfb27e392d3",
   "lastOpenFiles": [
-    "docs/res/Pasted image 20261114143746.png",
+    "docs/res/Pasted image 20261115154156.png",
+    "docs/Basic challenge info and updates.md",
     "docs/Programming and electronics.md",
+    "docs/Programming and electronics.html",
+    "docs/Slides - on the go workshop 2.md",
+    "docs/res/Pasted image 20261114143746.png",
     "docs/res/Pasted image 20261113000306.png",
     "docs/res/Pasted image 20261112194118.png",
     "docs/res/Pasted image 20261114131842.png",
     "docs/res/Pasted image 20261114125745.png",
-    "docs/Programming and electronics.html",
     "docs/res/Pasted image 20261114120815.png",
     "docs/Mechanical design and notes.md",
     "docs/res/Pasted image 20261112125232.png",
     "docs/Team logistics - Project management.md",
-    "docs/Slides - on the go workshop 2.md",
     "docs/res/Pasted image 20261112094225.png",
     "docs/res/Pasted image 20261112094131.png",
     "res/theme/neobeam-ahe.css~",
@@ -237,12 +223,10 @@
     "docs/Slides - on the go workshop 2.pdf",
     "res/theme/neobeam.css",
     "docs/res/Pasted image 20261103131302.png",
-    "docs/res/Pasted image 20261103130828.png",
     "README.md",
     "models/Tensegrety-casuals-v1.step",
     "docs/Team logistics - Project management.html",
     "docs/PCB Design.md",
-    "docs/Basic challenge info and updates.md",
     "docs/zoom/Meeting 3 - AI.md",
     "docs/zoom/Meeting 2 - AI.md",
     "docs/zoom/Meeting 1 - AI.md",
