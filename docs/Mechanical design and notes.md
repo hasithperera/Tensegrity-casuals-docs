@@ -44,7 +44,24 @@ theme: neobeam-neonbeam
 	- Fixed clearance issues to account for pcb 6 pin power connector height
 	- Filled in unnecessary holes/spaces
 	- Added columns/vertical extrusions to hold pcb and housing in place
+	- Made cutouts for better wiring
 
 ![bg right contain](res/Pasted%20image%2020261115154156.png)
 
+
 ---
+<!-- _header: "Mechanical Progress" -->
+
+- Installed heat-threaded inserts into motor enclosures and PCB housings
+- Assembled prototype for final strut design
+![bg right contain](res/Pasted%20image%2020261115175019.png)
+---
+
+# Print Progress
+
+- [x] Motor Mount x 6 ✅ 2026-11-15
+- [x] Motor Mount Cap x 6 ✅ 2026-11-15
+- [x] PCB Bottom Enclosure x 3 ✅ 2026-11-15
+- [ ] Modified PCB Top Enclosure x 1 (Test Print)
+- [ ] Final PCB Top Enclosure x 3
+- [ ] Final PCB Top Enclosure Resin x 1

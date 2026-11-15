@@ -18,7 +18,21 @@ Documentation for the Clemson Tensegrity challenge team **Casuals**
 - Use basic Markdown and LaTeX syntax as needed
 - Open the `source control view` for easy git actions
 
+---
+## Basic markdown sytax
 
+```
+# Header 1 - Title
+## Header 2 - sub title
+### Header 3
+
+Image set to background right/left contain - to fit in slides nicely 
+
+ ![bg right contain](path to image) 
+```
+
+ for more details look [here ](https://www.markdownguide.org/basic-syntax/)
+----
 ## To-do task list (auto-populated)
 
 ```tasks
