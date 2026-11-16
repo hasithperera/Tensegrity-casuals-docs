@@ -64,3 +64,5 @@ Designed by Justin H.
 ## Ratchet Strut Model Full Assembly
 
 ![](res/Pasted%20image%2020261116111015.png)
+
+![](res/Pasted%20image%2020261116111241.png)

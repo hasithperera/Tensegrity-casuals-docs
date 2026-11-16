@@ -108,33 +108,65 @@ Team Casuals |  Hasith Perera
 				- Use current sensor as feedback to limit power draw
 				- Export data to MQTT
 	- [ ] Init packet `I`
-			- `aaaasbbbbI`
-			- contains a 4-digit count for each motor 
-			- strut id as separator
+		- `aaaasbbbbI`
+		- contains a 4-digit count for each motor 
+		- strut id as separator
+	- [ ] IP packet
+		-  `ccc.dddxxN`
+			- N: Network mode
+			- ccc.ddd :  is the last part of the IP, assuming a 192.168.ccc.ddd address
+			- [ ] if its a `c.dd\0` truncate the string with 
+	- [ ] Ack packet -Reply
+		- `xxxxSxxxxR`
 	- [ ] Robot handshake
+		- Send init packet data to all struts
+			- wait for ack from strut all struts
+		- send Network packet
 ---
 # Internal Gyro
 
+- docs[ here](https://docs.arduino.cc/tutorials/nano-33-iot/imu-accelerometer/)
+- [x] MQTT data send ✅ 2026-11-16
+	- [x] plotting on android ✅ 2026-11-16
+	- [ ] save data in python
+
+
 ![bg left contain](res/Pasted%20image%2020261114143746.png)
 
-- These are the directions
 ---
-# Gyro todo
+## MQTT data rates
 
-- [ ] Basic data read
+- [x] MQTT spy plotting and recieve ✅ 2026-11-14
+	- Check the max supported data rate and packet loss compared to UDP
+	- 100 data points were sent in `~120 ms`
+- [ ] Redo PID experiments with MQTT and compare results
+
+![bg left contain](res/Pasted%20image%2020261114231226.png)
+
+---
+# Gyro and Acc - todo
+
+- [x] Basic data read ✅ 2026-11-16
 - [ ] Avg and data send 
 - [ ] Data request packet
-	- [ ] 
 
+---
+# Current sensor 
+
+- Basics info: https://cdn-learn.adafruit.com/downloads/pdf/adafruit-ina260-current-voltage-power-sensor-breakout.pdf
+	- [ ] current readings during drop mode
+	- [ ] apply a feedback in the drop mode to reduce speed to maintain a low current
 ----
 # Tangent - Docker install on Mac
 
-- https://docs.docker.com/desktop/setup/install/mac-install/
-- Followed the tutorial here
+- Followed the tutorial [here]( https://docs.docker.com/desktop/setup/install/mac-install/)
 - **Docker** is running fine:
 	- I can connect to it locally using my Mac
 	- but my firewall rules are not allowing in coming connections
 		- Talk to IT to add an exception to 1883
 - Pending
 	- Run it on a Pi or use my linux PC to test it
+	- [x] I can run `mosquitto`  on termux on my android ✅ 2026-11-14
+		- [x] Need to test data rates ✅ 2026-11-16
+		- [ ] test with an increasing counter, simulating the rotating encoder
 ---
