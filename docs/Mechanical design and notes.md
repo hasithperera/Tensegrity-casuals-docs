@@ -54,6 +54,8 @@ theme: neobeam-neonbeam
 
 - Installed heat-threaded inserts into motor enclosures and PCB housings
 - Assembled prototype for final strut design
+- Thingiverse link [here](https://www.thingiverse.com/thing:7436112/files)
+
 ![bg right contain](res/Pasted%20image%2020261115175019.png)
 ---
 
