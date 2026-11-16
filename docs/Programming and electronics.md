@@ -20,12 +20,12 @@ Team Casuals |  Hasith Perera
 
 ## 11-Nov
 
-- Tested the remaining nano 33 IoT boards with USB power, and they both show 3.3v on the out put pin and are not heating up (Tested fresh out the box)
+- Tested the remaining nano 33 IoT boards with USB power, and they both show 3.3v on the output pin and are not heating up (Tested fresh out the box)
 - Unit 1:
-	- soldered header pins
+	- Soldered header pins
 	- blink running 
 	- 3v3 pin measured: 3.03 V 1629 h
-	- Keep it plug in for 15 mins and monitor temp
+	- Keep it plugged in for 15 mins and monitor temp
 ---
 ![bg contain](res/Pasted%20image%2020261112094131.png)
 
@@ -113,6 +113,14 @@ Team Casuals |  Hasith Perera
 			- strut id as separator
 	- [ ] Robot handshake
 ---
+# Python controller
+
+- [x] Basics fwd,rev,stop and custom setpoint interface ✅ 2026-11-12
+- [ ] Send init packet
+- [ ] Drop mode packet
+- [ ] Data request packet
+
+---
 # Internal Gyro
 
 ![bg left contain](res/Pasted%20image%2020261114143746.png)
@@ -131,7 +139,7 @@ Team Casuals |  Hasith Perera
 
 - https://docs.docker.com/desktop/setup/install/mac-install/
 - Followed the tutorial here
-- **Docker** is running fine:
+- [x] **Docker** is running fine: ✅ 2026-11-14
 	- I can connect to it locally using my Mac
 	- but my firewall rules are not allowing in coming connections
 		- Talk to IT to add an exception to 1883

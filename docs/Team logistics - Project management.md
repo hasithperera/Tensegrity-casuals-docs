@@ -111,20 +111,20 @@
 	- Current BOM is the reduced BOM
 ---
 -  Mostly sharing what we learn from tomorrow's meeting, and if they question the cost or whatever, that would go in there
-- [ ] Get you all setup with Obsidian and git (get you used to that) #Hasith 
+- [x] Get you all setup with Obsidian and git (get you used to that) #Hasith ✅ 2026-11-15
 - Programming basics
 - Because we have 3 struts, we can write code for it simultaneously. (I am sure I can get it done by myself but getting you guys some skills may help in case I get busy) 
 	- [ ] Try to write code with AI ? (I don't like this or do this but you all can try it and see which version does better) 
 ---
 # todo - Mechanical 
-- [ ] Justin: tell us how's the progress on the 3D printing #Justin 
+- [x] Justin: tell us how's the progress on the 3D printing #Justin ✅ 2026-11-15
 	- [x] Model with ratchet: can you send me the files (or put them in git, with a README) ✅ 2026-10-26
 	- [ ] Endcap: can we redesign this to print with the resin printer (for some deformable rubber-like material)
 - [ ] ROS - can someone learn about this and find a tutorial to follow #name
 ---
 ## Meeting 4 - 29/10
 
-- [ ] Printing progress #Justin 
+- [x] Printing progress #Justin ✅ 2026-11-15
 	- Changes in the PCB holder and PCB cover
 	- Justin
 		- 3 done already. 
@@ -147,7 +147,7 @@
 	- so called agents - I don't think it will work too well but who knows maybe it will be faster
 - [ ]  Item pickup and tracking
 	- [x] need some one to do this, email Luyang/TA basically to get them, check the items off in, and verify the content with what we ordered - not too hard ✅ 2026-10-29
-	- [ ] Email to Cath - Justin ? (or talk to her) #Justin 
+	- [x] Email to Cath - Justin ? (or talk to her) #Justin ✅ 2026-11-15
 - [ ] Start thinking about the report
 	- put down a doc
 ----
