@@ -129,6 +129,7 @@ Team Casuals |  Hasith Perera
 - [x] MQTT spy plotting and recieve ✅ 2026-11-14
 	- Check the max supported data rate and packet loss compared to UDP
 	- 100 data points were sent in `~120 ms`
+- [ ] Redo PID experiments with MQTT and compare results
 
 ![](res/Pasted%20image%2020261114231226.png)
 
