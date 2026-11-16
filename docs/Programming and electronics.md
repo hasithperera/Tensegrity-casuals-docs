@@ -108,16 +108,26 @@ Team Casuals |  Hasith Perera
 				- Use current sensor as feedback to limit power draw
 				- Export data to MQTT
 	- [ ] Init packet `I`
-			- `aaaasbbbbI`
-			- contains a 4-digit count for each motor 
-			- strut id as separator
+		- `aaaasbbbbI`
+		- contains a 4-digit count for each motor 
+		- strut id as separator
+	- [ ] IP packet
+		-  `ccc.dddxxN`
+			- N: Network mode
+			- ccc.ddd :  is the last part of the IP, assuming a 192.168.ccc.ddd address
+			- [ ] if its a `c.dd\0` truncate the string with 
+	- [ ] Ack packet -Reply
+		- `xxxxSxxxxR`
 	- [ ] Robot handshake
+		- Send init packet data to all struts
+			- wait for ack from strut all struts
+		- send Network packet
 ---
 # Internal Gyro
 
 - docs[ here](https://docs.arduino.cc/tutorials/nano-33-iot/imu-accelerometer/)
-- [ ] MQTT data send 
-	- [ ] plotting on android
+- [x] MQTT data send ✅ 2026-11-16
+	- [x] plotting on android ✅ 2026-11-16
 	- [ ] save data in python
 
 
