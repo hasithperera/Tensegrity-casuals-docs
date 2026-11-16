@@ -131,12 +131,12 @@ Team Casuals |  Hasith Perera
 	- 100 data points were sent in `~120 ms`
 - [ ] Redo PID experiments with MQTT and compare results
 
-![](res/Pasted%20image%2020261114231226.png)
+![bg left contain](res/Pasted%20image%2020261114231226.png)
 
 ---
-# Gyro todo
+# Gyro and Acc - todo
 
-- [ ] Basic data read
+- [x] Basic data read ✅ 2026-11-16
 - [ ] Avg and data send 
 - [ ] Data request packet
 
@@ -149,8 +149,7 @@ Team Casuals |  Hasith Perera
 ----
 # Tangent - Docker install on Mac
 
-- https://docs.docker.com/desktop/setup/install/mac-install/
-- Followed the tutorial here
+- Followed the tutorial [here]( https://docs.docker.com/desktop/setup/install/mac-install/)
 - **Docker** is running fine:
 	- I can connect to it locally using my Mac
 	- but my firewall rules are not allowing in coming connections
@@ -158,6 +157,6 @@ Team Casuals |  Hasith Perera
 - Pending
 	- Run it on a Pi or use my linux PC to test it
 	- [x] I can run `mosquitto`  on termux on my android ✅ 2026-11-14
-		- [ ] Need to test data rates
+		- [x] Need to test data rates ✅ 2026-11-16
 		- [ ] test with an increasing counter, simulating the rotating encoder
 ---
