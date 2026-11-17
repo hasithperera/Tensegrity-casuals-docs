@@ -141,14 +141,16 @@ Team Casuals |  Hasith Perera
 - [ ] Data request packet
 
 ---
-# Internal Gyro
+# IMU basics
 
 - docs[ here](https://docs.arduino.cc/tutorials/nano-33-iot/imu-accelerometer/)
 - [x] MQTT data send ✅ 2026-11-16
 	- [x] plotting on android ✅ 2026-11-16
-	- [ ] save data in python
+	- [ ] save data in python or write a program to out put knobs touching the ground
 
-
+- This is the orientation ?
+	- I think $a_y > M_0$ 
+	  
 ![bg left contain](res/Pasted%20image%2020261114143746.png)
 
 ---
