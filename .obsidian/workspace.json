@@ -14,12 +14,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Workshop updates.md",
+                "file": "docs/Programming and electronics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Workshop updates"
+              "title": "Programming and electronics"
             }
           }
         ]
@@ -220,9 +220,9 @@
   },
   "active": "8e539a6ada777be3",
   "lastOpenFiles": [
+    "docs/Workshop updates.md",
     "docs/Programming and electronics.md",
     "docs/Mechanical design and notes.md",
-    "docs/Workshop updates.md",
     "docs/res/Pasted image 20261117100843.png",
     "docs/res/Pasted image 20261117100616.png",
     "docs/res/Pasted image 20261116221955.png",
