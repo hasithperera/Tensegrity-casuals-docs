@@ -126,7 +126,7 @@ Team Casuals |  Hasith Perera
 			- ccc.ddd :  is the last part of the IP, assuming a 192.168.ccc.ddd address
 			- [ ] if its a `c.dd\0` truncate the string with 
 	- [ ] Ack packet -Reply
-		- `xxxxSxxxxR`
+		- `xxxxAsBBmR`
 	- [ ] Robot handshake
 		- Send init packet data to all struts 
 			- two packets 
@@ -197,3 +197,20 @@ Team Casuals |  Hasith Perera
 ![](res/Pasted%20image%2020261116221955.png)
 
 ---
+## MQTT PID experiments
+
+| exp_id | params               |
+| ------ | -------------------- |
+| 29     | Kp=.8,Ki=0, Kd=.01;  |
+| 30     | Kp=.4,Ki=0, Kd=.01;  |
+| 34     | Kp=.4,Ki=0, Kd=.2;   |
+| 35     | Kp=1.5,Ki=0, Kd=.01; |
+
+---
+## We can get high-speed data now !
+
+![center](res/Pasted%20image%2020261117100843.png)
+
+---
+
+ 

@@ -90,7 +90,7 @@ Hasith Perera, Justin Hsu, David Niemczura, and Jaylin Washington
 ---
  # Workshop 4: Update
 Team Casuals | Tensegrity
-Hasith Perera, Justin Hsu, David Niemczura, and Jaylin Washington
+Hasith Perera, Justin Hsu, David Niemczura ~~and Jaylin Washington~~
 <!-- _class: title -->
 
 ---
@@ -128,3 +128,6 @@ Hasith Perera, Justin Hsu, David Niemczura, and Jaylin Washington
 ### Stage 2: Stride/locomotion (0%)
 
 ----
+## We can get high-speed data now !
+
+![center](res/Pasted%20image%2020261117100843.png)
