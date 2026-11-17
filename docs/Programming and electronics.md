@@ -197,3 +197,19 @@ Team Casuals |  Hasith Perera
 ![](res/Pasted%20image%2020261116221955.png)
 
 ---
+## State prediction and estimation 
+
+### actions
+- [x] MQTT python Rx script ✅ 2026-11-17
+- [ ] MQTT data logger for PID data inside the PID loop
+	- [ ] Experiments need to be done before we install every thing 📅 2026-11-18 
+
+---
+## Processing 4
+
+- Download [here](https://processing.org/download)
+- Find more info about mqtt and plotting the data I can get out
+- [ ] 🔽 #Justin #David 
+- [ ] Find the $\theta,\phi$ and rotate it in near real time
+
+---
