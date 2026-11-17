@@ -126,3 +126,5 @@ Hasith Perera, Justin Hsu, David Niemczura, and Jaylin Washington
 ### Stage 1: 3-strut assembly (0%)
 
 ### Stage 2: Stride/locomotion (0%)
+
+----

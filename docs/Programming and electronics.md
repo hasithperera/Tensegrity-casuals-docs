@@ -113,10 +113,13 @@ Team Casuals |  Hasith Perera
 			- Increase tension for all motors
 				- Use current sensor as feedback to limit power draw
 				- Export data to MQTT
-	- [ ] Init packet `I`
-		- `aaaasbbbbI`
-		- contains a 4-digit count for each motor 
-		- strut id as separator
+	- [x] Init packet `I` - v2 ✅ 2026-11-16
+		- `aaaaAsBBmI` 
+		- All capital letters are packet separators 
+		- **aaaa** : contains a 4-digit count
+		- **S**: strut id
+		- **M**: motor id
+		- Modified packet due to implementation details
 	- [ ] IP packet
 		-  `ccc.dddxxN`
 			- N: Network mode
@@ -125,7 +128,8 @@ Team Casuals |  Hasith Perera
 	- [ ] Ack packet -Reply
 		- `xxxxSxxxxR`
 	- [ ] Robot handshake
-		- Send init packet data to all struts
+		- Send init packet data to all struts 
+			- two packets 
 			- wait for ack from strut all struts
 		- send Network packet
 ---
@@ -183,4 +187,13 @@ Team Casuals |  Hasith Perera
 	- [x] I can run `mosquitto`  on termux on my android ✅ 2026-11-14
 		- [x] Need to test data rates ✅ 2026-11-16
 		- [ ] test with an increasing counter, simulating the rotating encoder
+---
+## init cmd - aaaaAsBBmI
+
+- Changed the command syntax to fix memory issues
+- Tested the structure via UDP
+- Two packets are needed with the v2 syntax to set the init conditions
+
+![](res/Pasted%20image%2020261116221955.png)
+
 ---

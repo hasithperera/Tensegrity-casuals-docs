@@ -13,28 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Workshop updates.md",
+                "file": "docs/Programming and electronics.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Workshop updates"
-            }
-          }
-        ]
-      },
-      {
-        "id": "ff1ced9e52997a78",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "ee02692606db19c7",
-            "type": "leaf",
-            "state": {
-              "type": "marp-preview-view",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Deck Preview"
+              "title": "Programming and electronics"
             }
           }
         ]
@@ -201,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 482.96875
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -218,6 +202,8 @@
   },
   "active": "8e539a6ada777be3",
   "lastOpenFiles": [
+    "docs/res/Pasted image 20261116221955.png",
+    "docs/Workshop updates.md",
     "docs/res/Pasted image 20261116212325.png",
     "docs/res/Pasted image 20261116211609.png",
     "docs/Team logistics - Project management.md",
@@ -230,8 +216,6 @@
     "models/res/Pasted image 20261116110213.png",
     "models/res/Pasted image 20261116110202.png",
     "models/res/Pasted image 20261116110148.png",
-    "docs/res/Pasted image 20261114231226.png",
-    "docs/Workshop updates.md",
     "docs/Mechanical design and notes.md",
     "README.md",
     "docs/Programming and electronics.html",
