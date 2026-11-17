@@ -94,3 +94,35 @@ Hasith Perera, Justin Hsu, David Niemczura, and Jaylin Washington
 <!-- _class: title -->
 
 ---
+![bg right contain](res/Pasted%20image%2020261116211609.png)
+
+## Despite delays we are still keeping on track ! 
+## (about a week behind)
+
+---
+
+<!--_header: "Mechanical progress" -->
+
+## 98% completed
+
+- All the parts are printed 
+- Need som TPU parts
+- Possible carbon fiber rod
+	- Do lab testing to find failure modes 
+	- Keep my mechanical folks busy :P
+
+![bg right contain](res/Pasted%20image%2020261116212325.png)
+
+---
+<!--_header: "PCB basic electronics and control system" -->
+
+## 30% done
+
+- Basic verification is done for motors and encoders 
+- Have a PID controller that is working and evaluated and optimized for its performance
+
+## Full control system is still in the works
+### Stage 0: single strut operation (90%)
+### Stage 1: 3-strut assembly (0%)
+
+### Stage 2: Stride/locomotion (0%)

@@ -93,11 +93,12 @@ Team Casuals |  Hasith Perera
 ---
 - [ ] Controller interface
 	- [x] Basic length set packet ✅ 2026-11-14
-	- [ ] Test mode packet
+	- [x] Test mode packet ✅ 2026-11-16
 		- Need to implement this to only test one motor at a time when both motors are installed
 		- Packet spec: `aabbccxxMT`
 			- T: test mode
 			- M: 0/1 specify which motor to activate
+		- [x] Check for a possible bug in this code, memory over write #Hasith #bug ✅ 2026-11-16
 	- [ ] Data request packets
 		-  `xxxxSxxxxA`: Packet spec
 			- S: strut id
