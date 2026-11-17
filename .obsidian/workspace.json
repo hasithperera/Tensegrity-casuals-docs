@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "models/Readme.md",
+                "file": "docs/Mechanical design and notes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Readme"
+              "title": "Mechanical design and notes"
             }
           }
         ]
@@ -202,10 +202,10 @@
   },
   "active": "968a1b59812f6f80",
   "lastOpenFiles": [
+    "models/Readme.md",
     "docs/Basic challenge info and updates.md",
     "docs/Mechanical design and notes.md",
     "models/res/Ratchet Knob CAD.png",
-    "models/Readme.md",
     "models/res/Pasted image 20261116111241.png",
     "docs/res/Pasted image 20261114231226.png",
     "models/res/Pasted image 20261116111015.png",
