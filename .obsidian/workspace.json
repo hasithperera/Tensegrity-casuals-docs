@@ -4,12 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "bdc3eeeb5844a719",
+        "id": "9a0d232207fae0aa",
         "type": "tabs",
-        "dimension": 41.27617148554337,
         "children": [
           {
-            "id": "8e539a6ada777be3",
+            "id": "afd6a05b452ff546",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -20,23 +19,6 @@
               },
               "icon": "lucide-file",
               "title": "Programming and electronics"
-            }
-          }
-        ]
-      },
-      {
-        "id": "4da66b65ebe63854",
-        "type": "tabs",
-        "dimension": 58.723828514456635,
-        "children": [
-          {
-            "id": "6d104a7c47ab1904",
-            "type": "leaf",
-            "state": {
-              "type": "marp-preview-view",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Deck Preview"
             }
           }
         ]
@@ -203,7 +185,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 536.05859375
+    "width": 433.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -218,39 +200,41 @@
       "marp-slides:Show Slide Preview": false
     }
   },
-  "active": "8e539a6ada777be3",
+  "active": "afd6a05b452ff546",
   "lastOpenFiles": [
-    "docs/Workshop updates.md",
-    "docs/Programming and electronics.md",
-    "docs/Mechanical design and notes.md",
     "docs/res/Pasted image 20261117100843.png",
     "docs/res/Pasted image 20261117100616.png",
-    "docs/res/Pasted image 20261116221955.png",
-    "docs/res/Pasted image 20261116212325.png",
-    "docs/res/Pasted image 20261116211609.png",
-    "docs/Team logistics - Project management.md",
     "models/res/Pasted image 20261116111241.png",
     "models/res/Pasted image 20261116111015.png",
     "models/res/Pasted image 20261116110822.png",
     "models/res/Pasted image 20261116110633.png",
     "models/res/Pasted image 20261116110346.png",
+    "models/res/Pasted image 20261116110213.png",
+    "models/res/Pasted image 20261116110202.png",
+    "models/res/Pasted image 20261116110148.png",
+    "docs/res/Pasted image 20261116221955.png",
+    "docs/Workshop updates.md",
+    "models/Readme.md",
+    "docs/Basic challenge info and updates.md",
+    "docs/Mechanical design and notes.md",
+    "docs/PCB Design.md",
+    "docs/Team logistics - Project management.md",
+    "docs/Programming and electronics.md",
     "README.md",
-    "docs/Programming and electronics.html",
+    "docs/Slides - on the go workshop 2.md",
     "res/theme/neobeam-ahe.css~",
     "res/theme/neobeam-ahe.css",
     "docs/Slides - on the go workshop 2.pdf",
     "res/theme/neobeam.css",
     "models/Tensegrety-casuals-v1.step",
     "docs/Team logistics - Project management.html",
-    "docs/PCB Design.md",
-    "docs/Basic challenge info and updates.md",
     "docs/zoom/Meeting 3 - AI.md",
     "docs/zoom/Meeting 2 - AI.md",
     "docs/zoom/Meeting 1 - AI.md",
     "docs/zoom",
-    "models/Readme.md",
     "res/theme/beamer.css",
     "res/theme",
+    "docs/Slides - on the go workshop 2.html",
     "models/solidworks/Readme.md"
   ]
 }
