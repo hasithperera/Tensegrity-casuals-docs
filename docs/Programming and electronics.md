@@ -20,12 +20,12 @@ Team Casuals |  Hasith Perera
 
 ## 11-Nov
 
-- Tested the remaining nano 33 IoT boards with USB power, and they both show 3.3v on the out put pin and are not heating up (Tested fresh out the box)
+- Tested the remaining nano 33 IoT boards with USB power, and they both show 3.3v on the output pin and are not heating up (Tested fresh out the box)
 - Unit 1:
-	- soldered header pins
+	- Soldered header pins
 	- blink running 
 	- 3v3 pin measured: 3.03 V 1629 h
-	- Keep it plug in for 15 mins and monitor temp
+	- Keep it plugged in for 15 mins and monitor temp
 ---
 ![bg contain](res/Pasted%20image%2020261112094131.png)
 
@@ -93,6 +93,12 @@ Team Casuals |  Hasith Perera
 ---
 - [ ] Controller interface
 	- [x] Basic length set packet ✅ 2026-11-14
+	- [x] Test mode packet ✅ 2026-11-16
+		- Need to implement this to only test one motor at a time when both motors are installed
+		- Packet spec: `aabbccxxMT`
+			- T: test mode
+			- M: 0/1 specify which motor to activate
+		- [x] Check for a possible bug in this code, memory over write #Hasith #bug ✅ 2026-11-16
 	- [ ] Data request packets
 		-  `xxxxSxxxxA`: Packet spec
 			- S: strut id
@@ -107,30 +113,44 @@ Team Casuals |  Hasith Perera
 			- Increase tension for all motors
 				- Use current sensor as feedback to limit power draw
 				- Export data to MQTT
-	- [ ] Init packet `I`
-		- `aaaasbbbbI`
-		- contains a 4-digit count for each motor 
-		- strut id as separator
+	- [x] Init packet `I` - v2 ✅ 2026-11-16
+		- `aaaaAsBBmI` 
+		- All capital letters are packet separators 
+		- **aaaa** : contains a 4-digit count
+		- **S**: strut id
+		- **M**: motor id
+		- Modified packet due to implementation details
 	- [ ] IP packet
 		-  `ccc.dddxxN`
 			- N: Network mode
 			- ccc.ddd :  is the last part of the IP, assuming a 192.168.ccc.ddd address
 			- [ ] if its a `c.dd\0` truncate the string with 
 	- [ ] Ack packet -Reply
-		- `xxxxSxxxxR`
+		- `xxxxAsBBmR`
 	- [ ] Robot handshake
-		- Send init packet data to all struts
+		- Send init packet data to all struts 
+			- two packets 
 			- wait for ack from strut all struts
 		- send Network packet
 ---
-# Internal Gyro
+# Python controller
+
+- [x] Basics fwd,rev,stop and custom setpoint interface ✅ 2026-11-12
+- [ ] Send init packet
+- [ ] Drop mode packet
+- [ ] Data request packet
+
+---
+# IMU basics
 
 - docs[ here](https://docs.arduino.cc/tutorials/nano-33-iot/imu-accelerometer/)
 - [x] MQTT data send ✅ 2026-11-16
 	- [x] plotting on android ✅ 2026-11-16
-	- [ ] save data in python
+	- [ ] save data in python or write a program to out put knobs touching the ground
 
-
+- This is the orientation ?
+	- I think $a_y > M_0$ 
+	  
 ![bg left contain](res/Pasted%20image%2020261114143746.png)
 
 ---
@@ -170,3 +190,41 @@ Team Casuals |  Hasith Perera
 		- [x] Need to test data rates ✅ 2026-11-16
 		- [ ] test with an increasing counter, simulating the rotating encoder
 ---
+## init cmd - aaaaAsBBmI
+
+- Changed the command syntax to fix memory issues
+- Tested the structure via UDP
+- Two packets are needed with the v2 syntax to set the init conditions
+
+![](res/Pasted%20image%2020261116221955.png)
+
+---
+## MQTT PID experiments
+
+| exp_id | params               |
+| ------ | -------------------- |
+| 29     | Kp=.8,Ki=0, Kd=.01;  |
+| 30     | Kp=.4,Ki=0, Kd=.01;  |
+| 34     | Kp=.4,Ki=0, Kd=.2;   |
+| 35     | Kp=1.5,Ki=0, Kd=.01; |
+
+---
+## We can get high-speed data now !
+
+![center](res/Pasted%20image%2020261117100843.png)
+
+---
+
+## Initial Measurement Testing
+
+- Yale Gait Documentation
+
+![](res/Pasted%20image%2020261122161300.png)
+ 
+![](res/Pasted%20image%2020261122161440.png)
+
+- Initial Calibration
+
+![](res/IMG_0406.jpg)
+
+![](res/IMG_0407%201.jpg)
