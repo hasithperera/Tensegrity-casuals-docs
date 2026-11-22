@@ -173,3 +173,20 @@
 			- I am fine with doing it on a weekend if needed
 			- Exam week - No due to others probably (I am actually fine with it)
 ---
+## Team progress and updates
+
+## New goal for us - documentation
+- [ ] Complete the report 📅 2026-12-02 
+- [ ] Complete slides 📅 2026-12-02 
+- [ ] practice run the talk as a group 📅 2026-12-03
+## Tasks
+ - [ ] three step gait fwd
+ - [ ] three step gait rev
+ - [ ] turn gait ? (only if I can use Yale gait data to do the fwd gait)
+ - [ ] movement on Grass test and video
+ - [ ] movement on floor video
+ - [ ] drop test 1 m video
+ - [ ] drop test 2 m video
+ - [ ] automatic drop mode detection
+ - [ ] automatic gait identification and semi automatic movement
+---

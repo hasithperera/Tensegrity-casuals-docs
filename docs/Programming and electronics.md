@@ -235,6 +235,33 @@ Team Casuals |  Hasith Perera
 ## We can get high-speed data now !
 
 ![center](res/Pasted%20image%2020261117100843.png)
+Figure shows encoder A count with different PID tuning coefficients. We selected the $k_p=0.8$ solution as out final setting
+
+---
+
+## update- Nov 21
+
+- Replaced the robot strings and reduced the fix string distance at 18-19 cm
+- New configuration was much batter than all the previous configurations we have had in the past
+- Designed a python program to test gaits `test_move.py` where we can command all 6 motors at the same time
+	- gait is saved as text files
+	- Calibration has to be done manually still at startup
+	- [ ] implement a calib save and load function
+---
+## Gait file spec
+
+- Comment syntax is `#`
+- Valid moves contain 6 comma separated ints.
+- each line is evaluated for incoming commands
+- Current command
+	- `d` - delay (4 s delay needed after moves, to let them complete)
+	- `ds` - delay short
+	- `h` - halt (stop all motors)
+	- `e` - end gait
+---
+![center](res/Pasted%20image%2020261122014430.png)
+
+Robot standing on its own with the new configuration
 
 ---
 ## Gait - flip 1
@@ -285,4 +312,3 @@ r
 250,200,100,80,120,120
 end
 ```
-
