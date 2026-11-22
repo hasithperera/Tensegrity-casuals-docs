@@ -95,14 +95,19 @@ Team Casuals |  Hasith Perera
 	- [x] Basic length set packet ✅ 2026-11-14
 	- [x] Test mode packet ✅ 2026-11-16
 		- Need to implement this to only test one motor at a time when both motors are installed
-		- Packet spec: `aabbccxxMT`
+		- Packet spec: `aabbccxSMT`
 			- T: test mode
 			- M: 0/1 specify which motor to activate
+			- S: strut ID
 		- [x] Check for a possible bug in this code, memory over write #Hasith #bug ✅ 2026-11-16
-	- [ ] Data request packets
-		-  `xxxxSxxxxA`: Packet spec
-			- S: strut id
+	- [x] Data request packets ✅ 2026-11-19
+		-  `xxxxxxMSR`: Packet spec
+			- S: strut id , if S='A' every strut responds
 			- A: acceleration data
+			- M: specified mode
+				- `V`: vibe test mode
+					- 30 s High speed data dump
+				- P : PID mode
 	- [ ] Drop mode
 		- `xxxxxxxxxD`: packet spec
 			- D: Drop mode
@@ -120,13 +125,19 @@ Team Casuals |  Hasith Perera
 		- **S**: strut id
 		- **M**: motor id
 		- Modified packet due to implementation details
+	- [x] Halt packet ✅ 2026-11-19
+		- ---- ---SMH
+		- S: 0/1/2
+		- If needed --- to halt individual motor
+			- M: 0/1/2
+				- 2 is stop all motors in the strut
 	- [ ] IP packet
 		-  `ccc.dddxxN`
 			- N: Network mode
 			- ccc.ddd :  is the last part of the IP, assuming a 192.168.ccc.ddd address
 			- [ ] if its a `c.dd\0` truncate the string with 
 	- [ ] Ack packet -Reply
-		- `xxxxAsBBmR`
+		- `xxxxAsBBmA`
 	- [ ] Robot handshake
 		- Send init packet data to all struts 
 			- two packets 
@@ -214,5 +225,52 @@ Team Casuals |  Hasith Perera
 ![center](res/Pasted%20image%2020261117100843.png)
 
 ---
+## Gait - flip 1
 
- 
+```
+# A,B,C,D,E,F,G
+156,180,150,153,150,143
+d
+160,160,125,125,180,200
+d
+160,90,100,180,250,250
+d 
+d
+160,200,100,150,100,200
+160,200,80,100,100,100
+d
+d
+r
+end
+```
+
+---
+## Flip 2
+
+```
+# A,B,C,D,E,F,G
+160,200,100,150,100,200
+d
+r
+160,200,200,150,100,120
+d
+r
+200,200,100,100,200,120
+end
+```
+
+```
+# A,B,C,D,E,F,G
+160,200,100,150,100,200
+d
+r
+160,200,200,150,100,120
+d
+r
+200,200,100,100,200,120
+d 
+r
+250,200,100,80,120,120
+end
+```
+
