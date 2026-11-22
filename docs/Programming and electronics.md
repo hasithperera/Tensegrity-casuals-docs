@@ -93,6 +93,18 @@ Team Casuals |  Hasith Perera
 ---
 - [ ] Controller interface
 	- [x] Basic length set packet ✅ 2026-11-14
+		- `aabbccxxxx` : v1
+		- [ ] add more config :v2
+			- [x] `aabbccxMO` ✅ 2026-11-21
+				- S:specifies  simultaneous mode
+				- M: int 8: use binary shift to select motors 
+					- M & (1<< strut_id)
+					- can get more than one strut to respond
+			- [x] `aabbccxMS`: schedule move ✅ 2026-11-21
+				- save move config for specific motor 
+				- add an mqtt response
+			- [x] `xxxxxxML`: load and execute last scheduled move to the selected struts by the load cmd ✅ 2026-11-21
+				
 	- [x] Test mode packet ✅ 2026-11-16
 		- Need to implement this to only test one motor at a time when both motors are installed
 		- Packet spec: `aabbccxSMT`
