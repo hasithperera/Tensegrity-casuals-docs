@@ -238,15 +238,25 @@ Team Casuals |  Hasith Perera
 Figure shows encoder A count with different PID tuning coefficients. We selected the $k_p=0.8$ solution as out final setting
 
 ---
+## Update - Nov 20
 
-## update- Nov 21
+- We worked on trying to design a gait for the robot
+- was not completely successful
+	- we got it to do one flip but then it laid flat on the tabel
+- My python commanding system needed to be improved to be able to do multiple moves at once
+	- this is a capability the arduino have by design but I have not implemented a way to to in python
+	- [x] Robot state command ✅ 2026-11-21
+	- [x] load steps from a external file for full gait and repetability ✅ 2026-11-21
+
+---
+## Update- Nov 21
 
 - Replaced the robot strings and reduced the fix string distance at 18-19 cm
 - New configuration was much batter than all the previous configurations we have had in the past
 - Designed a python program to test gaits `test_move.py` where we can command all 6 motors at the same time
 	- gait is saved as text files
 	- Calibration has to be done manually still at startup
-	- [ ] implement a calib save and load function
+	- [ ] implement a calib save and load function #Hasith 
 ---
 ## Gait file spec
 
@@ -312,3 +322,13 @@ r
 250,200,100,80,120,120
 end
 ```
+
+----
+# Nov - 22
+
+- Made the battery charging system and connector cables needed
+- Charge cell at 4.2 V
+- [ ] Implement voltage monitoring on the Arduino #Hasith 
+- [ ] Print new strut for experiments #Justin 
+
+---
