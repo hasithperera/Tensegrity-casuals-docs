@@ -93,16 +93,33 @@ Team Casuals |  Hasith Perera
 ---
 - [ ] Controller interface
 	- [x] Basic length set packet ✅ 2026-11-14
+		- `aabbccxxxx` : v1
+		- [ ] add more config :v2
+			- [x] `aabbccxMO` ✅ 2026-11-21
+				- S:specifies  simultaneous mode
+				- M: int 8: use binary shift to select motors 
+					- M & (1<< strut_id)
+					- can get more than one strut to respond
+			- [x] `aabbccxMS`: schedule move ✅ 2026-11-21
+				- save move config for specific motor 
+				- add an mqtt response
+			- [x] `xxxxxxML`: load and execute last scheduled move to the selected struts by the load cmd ✅ 2026-11-21
+				
 	- [x] Test mode packet ✅ 2026-11-16
 		- Need to implement this to only test one motor at a time when both motors are installed
-		- Packet spec: `aabbccxxMT`
+		- Packet spec: `aabbccxSMT`
 			- T: test mode
 			- M: 0/1 specify which motor to activate
+			- S: strut ID
 		- [x] Check for a possible bug in this code, memory over write #Hasith #bug ✅ 2026-11-16
-	- [ ] Data request packets
-		-  `xxxxSxxxxA`: Packet spec
-			- S: strut id
+	- [x] Data request packets ✅ 2026-11-19
+		-  `xxxxxxMSR`: Packet spec
+			- S: strut id , if S='A' every strut responds
 			- A: acceleration data
+			- M: specified mode
+				- `V`: vibe test mode
+					- 30 s High speed data dump
+				- P : PID mode
 	- [ ] Drop mode
 		- `xxxxxxxxxD`: packet spec
 			- D: Drop mode
@@ -120,13 +137,19 @@ Team Casuals |  Hasith Perera
 		- **S**: strut id
 		- **M**: motor id
 		- Modified packet due to implementation details
+	- [x] Halt packet ✅ 2026-11-19
+		- ---- ---SMH
+		- S: 0/1/2
+		- If needed --- to halt individual motor
+			- M: 0/1/2
+				- 2 is stop all motors in the strut
 	- [ ] IP packet
 		-  `ccc.dddxxN`
 			- N: Network mode
 			- ccc.ddd :  is the last part of the IP, assuming a 192.168.ccc.ddd address
 			- [ ] if its a `c.dd\0` truncate the string with 
 	- [ ] Ack packet -Reply
-		- `xxxxAsBBmR`
+		- `xxxxAsBBmA`
 	- [ ] Robot handshake
 		- Send init packet data to all struts 
 			- two packets 
@@ -212,19 +235,114 @@ Team Casuals |  Hasith Perera
 ## We can get high-speed data now !
 
 ![center](res/Pasted%20image%2020261117100843.png)
+Figure shows encoder A count with different PID tuning coefficients. We selected the $k_p=0.8$ solution as out final setting
 
 ---
+## Update - Nov 20
 
-## Initial Measurement Testing
+ - We worked on trying to design a gait for the robot
+- was not completely successful
+	- we got it to do one flip but then it laid flat on the tabel
+- My python commanding system needed to be improved to be able to do multiple moves at once
+	- this is a capability the arduino have by design but I have not implemented a way to to in python
+	- [x] Robot state command ✅ 2026-11-21
+	- [x] load steps from a external file for full gait and repetability ✅ 2026-11-21
+
+---
+## Update- Nov 21
+
+- Replaced the robot strings and reduced the fix string distance at 18-19 cm
+- New configuration was much batter than all the previous configurations we have had in the past
+- Designed a python program to test gaits `test_move.py` where we can command all 6 motors at the same time
+	- gait is saved as text files
+	- Calibration has to be done manually still at startup
+	- [ ] implement a calib save and load function #Hasith 
+
+### Initial Measurement Testing
 
 - Yale Gait Documentation
 
-![](res/Pasted%20image%2020261122161300.png)
- 
-![](res/Pasted%20image%2020261122161440.png)
+![](res/Pasted%20image%2020261122161941.png)
 
-- Initial Calibration
+![](res/Pasted%20image%2020261122162003.png)
 
-![](res/IMG_0406.jpg)
+- Initial calibration
 
-![](res/IMG_0407%201.jpg)
+![](res/IMG_0406%201.jpg)
+
+![](res/IMG_0407%202.jpg)
+---
+## Gait file spec
+
+- Comment syntax is `#`
+- Valid moves contain 6 comma separated ints.
+- each line is evaluated for incoming commands
+- Current command
+	- `d` - delay (4 s delay needed after moves, to let them complete)
+	- `ds` - delay short
+	- `h` - halt (stop all motors)
+	- `e` - end gait
+---
+![center](res/Pasted%20image%2020261122014430.png)
+
+Robot standing on its own with the new configuration
+
+---
+## Gait - flip 1
+
+```
+# A,B,C,D,E,F,G
+156,180,150,153,150,143
+d
+160,160,125,125,180,200
+d
+160,90,100,180,250,250
+d 
+d
+160,200,100,150,100,200
+160,200,80,100,100,100
+d
+d
+r
+end
+```
+
+---
+## Flip 2
+
+```
+# A,B,C,D,E,F,G
+160,200,100,150,100,200
+d
+r
+160,200,200,150,100,120
+d
+r
+200,200,100,100,200,120
+end
+```
+
+```
+# A,B,C,D,E,F,G
+160,200,100,150,100,200
+d
+r
+160,200,200,150,100,120
+d
+r
+200,200,100,100,200,120
+d 
+r
+250,200,100,80,120,120
+end
+```
+
+----
+# Nov - 22
+
+- Made the battery charging system and connector cables needed
+- Charge cell at 4.2 V
+- [ ] Implement voltage monitoring on the Arduino #Hasith 
+- [ ] Print new strut for experiments #Justin 
+
+---
