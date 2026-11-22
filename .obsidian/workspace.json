@@ -22,6 +22,22 @@
             }
           }
         ]
+      },
+      {
+        "id": "114f9e6b24cad8fa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "54bdcd76be81d514",
+            "type": "leaf",
+            "state": {
+              "type": "marp-preview-view",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Deck Preview"
+            }
+          }
+        ]
       }
     ],
     "direction": "vertical"
@@ -202,6 +218,7 @@
   },
   "active": "afd6a05b452ff546",
   "lastOpenFiles": [
+    "docs/res/Pasted image 20261122014430.png",
     "docs/res/Pasted image 20261117100843.png",
     "docs/res/Pasted image 20261117100616.png",
     "models/res/Pasted image 20261116111241.png",
@@ -212,7 +229,6 @@
     "models/res/Pasted image 20261116110213.png",
     "models/res/Pasted image 20261116110202.png",
     "models/res/Pasted image 20261116110148.png",
-    "docs/res/Pasted image 20261116221955.png",
     "docs/Workshop updates.md",
     "models/Readme.md",
     "docs/Basic challenge info and updates.md",
