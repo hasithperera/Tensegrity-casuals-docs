@@ -83,7 +83,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 310.328125
+    "width": 310.328125,
+    "collapsed": true
   },
   "right": {
     "id": "397f74e5d00eb6e5",
@@ -202,6 +203,7 @@
   },
   "active": "8e539a6ada777be3",
   "lastOpenFiles": [
+    "docs/res/Pasted image 20261124153941.png",
     "docs/Team logistics - Project management.md",
     "docs/Programming and electronics.md",
     "docs/res/Pasted image 20261122014430.png",

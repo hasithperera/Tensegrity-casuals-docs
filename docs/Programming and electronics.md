@@ -329,6 +329,62 @@ end
 - Made the battery charging system and connector cables needed
 - Charge cell at 4.2 V
 - [ ] Implement voltage monitoring on the Arduino #Hasith 
-- [ ] Print new strut for experiments #Justin 
+- [x] Print new strut for experiments #Justin ✅ 2026-11-23
+
+---
+## 23 - Nov
+
+Notes: Base config
+```
+mqtt:1,2564,3679
+mqtt:2,3780,3723
+mqtt:0,2088,3499
+```
+
+- Verify the calibration
+- New  ground state:
+```
+	mqtt:2,2559,2516
+	mqtt:1,2769,3610
+	mqtt:0,2333,2799
+```
+
+---
+## FINAL GAIT
+
+```
+# A,B,C,D,E,F,G
+200,200,200,200,200,200
+delay
+# modified 24-Nov better calib
+130,100,200,190,180,200 
+delay
+# flip 1 
+250,70,250,180,80,70
+delay
+# flip ready2
+210,200,150,120,110,180
+delay
+# flip 2
+90,70,90,250,230,200
+delay
+h
+end
+```
+
+---
+## Reference Doc from [the Yale paper](https://arxiv.org/pdf/2501.15078)
+
+![bg right contain ](res/Pasted%20image%2020261124153941.png)
+
+```
+## Single move
+ [[1, 1, 0.1, 1, 1, 0.1], [0, 1, 1, 0, 1, 0.1] 
+ 
+ ## three rotations with mapping
+ [[1, 1, 0.1, 1, 1, 0.1], [0, 1, 1, 0, 1, 0.1], 
+ [1, 0.1, 1, 1, 0.1, 1], [1, 1, 0, 1, 0.1, 0], 
+ [0.1, 1, 1, 0.1, 1, 1], [1, 0, 1, 0.1, 0, 1]]
+```
 
 ---
