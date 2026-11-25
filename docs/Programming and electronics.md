@@ -258,15 +258,8 @@ Figure shows encoder A count with different PID tuning coefficients. We selected
 	- Calibration has to be done manually still at startup
 	- [ ] implement a calib save and load function #Hasith 
 
-### Initial Measurement Testing
+### Initial Measurement/Calibration Testing
 
-- Yale Gait Documentation
-
-![](res/Pasted%20image%2020261122161941.png)
-
-![](res/Pasted%20image%2020261122162003.png)
-
-- Initial calibration
 
 ![](res/IMG_0406%201.jpg)
 
@@ -343,6 +336,135 @@ end
 - Made the battery charging system and connector cables needed
 - Charge cell at 4.2 V
 - [ ] Implement voltage monitoring on the Arduino #Hasith 
-- [x] Print new strut for experiments #Justin ✅ 2026-11-24
+- [x] Print new strut for experiments #Justin ✅ 2026-11-23
 
 ---
+## 23 - Nov
+
+Notes: Base config
+```
+mqtt:1,2564,3679
+mqtt:2,3780,3723
+mqtt:0,2088,3499
+```
+
+- Verify the calibration
+- New  ground state:
+```
+	mqtt:2,2559,2516
+	mqtt:1,2769,3610
+	mqtt:0,2333,2799
+```
+
+---
+## FINAL GAIT
+
+```
+# A,B,C,D,E,F,G
+200,200,200,200,200,200
+delay
+# modified 24-Nov better calib
+130,100,200,190,180,200 
+delay
+# flip 1 
+250,70,250,180,80,70
+delay
+# flip ready2
+210,200,150,120,110,180
+delay
+# flip 2
+90,70,90,250,230,200
+delay
+# flip ready 3
+200,210,150,180,180,130
+# flip 3
+200,210,70,80,200,130
+delay
+200,200,200,200,200,200
+delay
+h
+end
+```
+
+---
+## Reference Doc from [the Yale paper](https://arxiv.org/pdf/2501.15078)
+
+![bg right contain ](res/Pasted%20image%2020261124153941.png)
+
+```
+## Single move
+ [[1, 1, 0.1, 1, 1, 0.1], [0, 1, 1, 0, 1, 0.1] 
+ 
+ ## three rotations with mapping
+ [[1, 1, 0.1, 1, 1, 0.1], [0, 1, 1, 0, 1, 0.1], 
+ [1, 0.1, 1, 1, 0.1, 1], [1, 1, 0, 1, 0.1, 0], 
+ [0.1, 1, 1, 0.1, 1, 1], [1, 0, 1, 0.1, 0, 1]]
+```
+
+---
+- Const string were measured: ref image for more
+- M00,M10,21 is on the ground in `g` mode
+
+```
+# modified 24-Nov better calib
+# v1
+# 130,100,160,190,184,200 
+# post drop
+130,150,160,190,184,200 
+delay
+r
+ds
+
+# flip 1 
+250,70,250,180,80,70
+# test step 21 > 72
+delay
+r
+ds
+
+# flip ready2
+210,200,150,120,110,180
+delay
+r
+ds
+
+# flip 2
+90,70,90,250,230,200
+delay
+r
+ds
+
+# flip ready 3
+#v1
+200,210,150,180,180,130 
+
+
+# stabalize the move #v2
+# 200,150,150,180,180,130 
+
+#v3
+# 200,150,150,180,140,130 
+delay
+r
+ds
+
+# flip 3
+# v1
+200,210,70,80,200,130
+delay
+# there is a while in 10
+h 
+r
+ds
+
+# 130,80,160,190,180,200 - v1 
+130,80,160,190,180,190
+delay
+r
+ds
+200,200,200,200,200,200
+delay
+
+end
+
+```
