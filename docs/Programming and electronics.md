@@ -343,6 +343,6 @@ end
 - Made the battery charging system and connector cables needed
 - Charge cell at 4.2 V
 - [ ] Implement voltage monitoring on the Arduino #Hasith 
-- [ ] Print new strut for experiments #Justin 
+- [x] Print new strut for experiments #Justin ✅ 2026-11-24
 
 ---
