@@ -240,7 +240,7 @@ Figure shows encoder A count with different PID tuning coefficients. We selected
 ---
 ## Update - Nov 20
 
-- We worked on trying to design a gait for the robot
+ - We worked on trying to design a gait for the robot
 - was not completely successful
 	- we got it to do one flip but then it laid flat on the tabel
 - My python commanding system needed to be improved to be able to do multiple moves at once
@@ -257,6 +257,20 @@ Figure shows encoder A count with different PID tuning coefficients. We selected
 	- gait is saved as text files
 	- Calibration has to be done manually still at startup
 	- [ ] implement a calib save and load function #Hasith 
+
+### Initial Measurement Testing
+
+- Yale Gait Documentation
+
+![](res/Pasted%20image%2020261122161941.png)
+
+![](res/Pasted%20image%2020261122162003.png)
+
+- Initial calibration
+
+![](res/IMG_0406%201.jpg)
+
+![](res/IMG_0407%202.jpg)
 ---
 ## Gait file spec
 

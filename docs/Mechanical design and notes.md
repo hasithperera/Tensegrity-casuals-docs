@@ -66,4 +66,4 @@ theme: neobeam-neonbeam
 - [x] PCB Bottom Enclosure x 3 ✅ 2026-11-15
 - [x] Modified PCB Top Enclosure x 1 (Test Print) ✅ 2026-11-16
 - [x] Final PCB Top Enclosure x 3 ✅ 2026-11-16
-- [ ] Final PCB Top Enclosure Resin x 1
+- [x] Final PCB Top Enclosure Resin x 1 ✅ 2026-11-17
