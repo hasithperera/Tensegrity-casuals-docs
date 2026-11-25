@@ -368,6 +368,13 @@ delay
 # flip 2
 90,70,90,250,230,200
 delay
+# flip ready 3
+200,210,150,180,180,130
+# flip 3
+200,210,70,80,200,130
+delay
+200,200,200,200,200,200
+delay
 h
 end
 ```
@@ -388,3 +395,69 @@ end
 ```
 
 ---
+- Const string were measured: ref image for more
+- M00,M10,21 is on the ground in `g` mode
+
+```
+# modified 24-Nov better calib
+# v1
+# 130,100,160,190,184,200 
+# post drop
+130,150,160,190,184,200 
+delay
+r
+ds
+
+# flip 1 
+250,70,250,180,80,70
+# test step 21 > 72
+delay
+r
+ds
+
+# flip ready2
+210,200,150,120,110,180
+delay
+r
+ds
+
+# flip 2
+90,70,90,250,230,200
+delay
+r
+ds
+
+# flip ready 3
+#v1
+200,210,150,180,180,130 
+
+
+# stabalize the move #v2
+# 200,150,150,180,180,130 
+
+#v3
+# 200,150,150,180,140,130 
+delay
+r
+ds
+
+# flip 3
+# v1
+200,210,70,80,200,130
+delay
+# there is a while in 10
+h 
+r
+ds
+
+# 130,80,160,190,180,200 - v1 
+130,80,160,190,180,190
+delay
+r
+ds
+200,200,200,200,200,200
+delay
+
+end
+
+```
