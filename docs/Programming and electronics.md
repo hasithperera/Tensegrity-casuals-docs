@@ -468,3 +468,22 @@ delay
 end
 
 ```
+
+---
+# Vibration Testing 
+
+
+| Experiment ID         | Note                                                   |
+| --------------------- | ------------------------------------------------------ |
+| 63                    | Testing Strut 0                                        |
+| 64                    | TPU Flat Strut - Bad Data                              |
+| 66                    | TPU Flat Strut - Random Vibration Testing Verification |
+| 67                    | TPU Flat Strut - Bad Data - No readings after 1.4 sec  |
+| 68                    | TPU Flat Strut - Waist Height, free fall               |
+| 69                    | PLA Cap - Bad data - no constant height                |
+| 70, 71 (junk), 75, 82 | Repeat PLA with constant height                        |
+| 76, 77                | TPU Cap                                                |
+| 78, 79                | Hollowed PLA Cap with TPU Cover                        |
+| 80, 81                | Original PLA Cap with TPU Cover                        |
+|                       |                                                        |
+
