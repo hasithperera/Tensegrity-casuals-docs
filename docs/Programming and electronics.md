@@ -84,12 +84,12 @@ Team Casuals |  Hasith Perera
 	- [x] Tuning and engineering plots to show the tuning ✅ 2026-11-14
 	- [x] UDP data send ✅ 2026-11-14
 		- This has some stability issues; may be due to its UDP and dropped traffic
-	- [ ] MQTT test for high-speed data output 
+	- [x] MQTT test for high-speed data output ✅ 2026-11-20
 		- [x] Need to find a way to run an MQTT server on Mac ✅ 2026-11-14
 			- Dockers
-			- [ ] fix firewall issue 
-	- [ ] Test both motors
-	- [ ] Implement motor state using global status array
+			- [x] fix firewall issue ✅ 2026-11-20
+	- [x] Test both motors ✅ 2026-11-20
+	- [x] Implement motor state using global status array ✅ 2026-11-20
 ---
 - [ ] Controller interface
 	- [x] Basic length set packet ✅ 2026-11-14
@@ -256,14 +256,20 @@ Figure shows encoder A count with different PID tuning coefficients. We selected
 - Designed a python program to test gaits `test_move.py` where we can command all 6 motors at the same time
 	- gait is saved as text files
 	- Calibration has to be done manually still at startup
-	- [ ] implement a calib save and load function #Hasith 
+	-  implement a calib save and load function #Hasith 
+		- This is not useful 
 
+---
 ### Initial Measurement/Calibration Testing
 
+- test the accuracy of motor movement
+	- There is some error probably due to internal initial calibration
 
-![](res/IMG_0406%201.jpg)
+![bg contain right](res/IMG_0406%201.jpg)
 
+---
 ![](res/IMG_0407%202.jpg)
+
 ---
 ## Gait file spec
 
@@ -279,56 +285,6 @@ Figure shows encoder A count with different PID tuning coefficients. We selected
 ![center](res/Pasted%20image%2020261122014430.png)
 
 Robot standing on its own with the new configuration
-
----
-## Gait - flip 1
-
-```
-# A,B,C,D,E,F,G
-156,180,150,153,150,143
-d
-160,160,125,125,180,200
-d
-160,90,100,180,250,250
-d 
-d
-160,200,100,150,100,200
-160,200,80,100,100,100
-d
-d
-r
-end
-```
-
----
-## Flip 2
-
-```
-# A,B,C,D,E,F,G
-160,200,100,150,100,200
-d
-r
-160,200,200,150,100,120
-d
-r
-200,200,100,100,200,120
-end
-```
-
-```
-# A,B,C,D,E,F,G
-160,200,100,150,100,200
-d
-r
-160,200,200,150,100,120
-d
-r
-200,200,100,100,200,120
-d 
-r
-250,200,100,80,120,120
-end
-```
 
 ----
 # Nov - 22
