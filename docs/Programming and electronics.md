@@ -426,8 +426,17 @@ end
 ```
 
 ---
-# Vibration Testing 
+# Vibration Testing process
 
+- Data file format: `time,millis,x,y,z,topic`
+- topic: this is not needed for your work, you can drop that data
+- `x,y,z` are acceleration components,
+- each experiment have at least one drop and may be more,
+- Experiment sequence: set fix height, hold it stable at that hight for ~2 s and then drop it
+- file name syntax: `mqtt_log_<exp id>.csv`
+
+---
+## Validation id nos
 
 | Experiment ID         | Note                                                   |
 | --------------------- | ------------------------------------------------------ |
@@ -441,5 +450,6 @@ end
 | 76, 77                | TPU Cap                                                |
 | 78, 79                | Hollowed PLA Cap with TPU Cover                        |
 | 80, 81                | Original PLA Cap with TPU Cover                        |
-|                       |                                                        |
+| 82, 83                | Potential PLA experiment (all other struts off)        |
 
+---
