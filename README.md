@@ -2,8 +2,9 @@
 
 This is complete  documentation for the Clemson Tensegrity challenge team **Casuals**. Members Hasith Perera, Justin Hsu and David Niemczura.
 
-![](res/Pasted%20image%2020261130213857.png)
-
+<p align="center">
+<img src="res/Pasted%20image%2020261130213857.png" alt="Final Tensegrity robot" width="300" align="center">
+</p>
 
 ## Navigation 
 
@@ -27,10 +28,5 @@ This is complete  documentation for the Clemson Tensegrity challenge team **Casu
 ## To-do task list (auto-populated only on Obsidian)
 
 ```tasks
-# Only tasks that are not done, that is, which begin like this (but without the quotes):
-#   '- [ ] ' or
-#   '* [ ] ' or
-#   '1. [ ] '
-# Indented tasks are supported, but only single-line tasks.
 not done
 ````
