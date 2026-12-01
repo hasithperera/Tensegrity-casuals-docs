@@ -1,4 +1,4 @@
-# Yale design files
+# Original Yale design files
 
 ![](res/Pasted%20image%2020261009222900.png)
 
@@ -20,6 +20,6 @@
 ## BOM per node:
 - Nano 33 IOT
 - Motor driver
-- Current sensor
+- Current sensor - This is was never used
 - Connectors
 ---

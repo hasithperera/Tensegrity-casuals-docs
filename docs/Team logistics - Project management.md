@@ -119,7 +119,7 @@
 # todo - Mechanical 
 - [x] Justin: tell us how's the progress on the 3D printing #Justin ✅ 2026-11-15
 	- [x] Model with ratchet: can you send me the files (or put them in git, with a README) ✅ 2026-10-26
-	- [ ] Endcap: can we redesign this to print with the resin printer (for some deformable rubber-like material)
+	- [x] Endcap: can we redesign this to print with the resin printer (for some deformable rubber-like material) ✅ 2026-11-30
 - [ ] ROS - can someone learn about this and find a tutorial to follow #name
 ---
 ## Meeting 4 - 29/10
@@ -129,7 +129,7 @@
 	- Justin
 		- 3 done already. 
 		- Needs the bottom PCB holder reprint
-	- [ ] TPU endcaps #David 
+	- [x] TPU endcaps #David ✅ 2026-11-30
 		- Ask Luyang 
 - [ ] Mechanical Assembly all done by 📅 2026-11-05 #David #Jaylin #Justin 
 	- [ ] fishing line and knots #David 
@@ -145,10 +145,10 @@
 - [ ] Programming 
 	- AI work flow ? I want to try this for this project
 	- so called agents - I don't think it will work too well but who knows maybe it will be faster
-- [ ]  Item pickup and tracking
+- [x] Item pickup and tracking ✅ 2026-11-30
 	- [x] need some one to do this, email Luyang/TA basically to get them, check the items off in, and verify the content with what we ordered - not too hard ✅ 2026-10-29
 	- [x] Email to Cath - Justin ? (or talk to her) #Justin ✅ 2026-11-15
-- [ ] Start thinking about the report
+- [x] Start thinking about the report ✅ 2026-11-30
 	- put down a doc
 ----
 ### Next checkin logistics
@@ -180,10 +180,10 @@
 - [ ] Complete slides 📅 2026-12-02 
 - [ ] practice run the talk as a group 📅 2026-12-03
 ## Tasks
- - [ ] three step gait fwd
+ - [x] three step gait fwd ✅ 2026-11-30
  - [ ] three step gait rev
- - [ ] turn gait ? (only if I can use Yale gait data to do the fwd gait)
- - [ ] movement on Grass test and video
+ - [x] turn gait ? (only if I can use Yale gait data to do the fwd gait) ✅ 2026-11-30
+ - [x] movement on Grass test and video ✅ 2026-11-30
  - [ ] movement on floor video
  - [ ] drop test 1 m video
  - [ ] drop test 2 m video

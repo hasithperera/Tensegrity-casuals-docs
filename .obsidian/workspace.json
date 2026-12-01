@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/Programming and electronics.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Programming and electronics"
+              "title": "README"
             }
           }
         ]
@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 310.328125,
-    "collapsed": true
+    "width": 310.328125
   },
   "right": {
     "id": "397f74e5d00eb6e5",
@@ -203,6 +202,27 @@
   },
   "active": "8e539a6ada777be3",
   "lastOpenFiles": [
+    "res/Pasted image 20261130213857.png",
+    "Getting started.md",
+    "models/Readme.md",
+    "models/Dev notes.md",
+    "pcb/Readme.md",
+    "pcb/Tensegrity-ahe-v2.sch",
+    "pcb/Tensegrity-ahe-v2.brd",
+    "pcb/Untitled",
+    "pcb/res/Pasted image 20261130212731.png",
+    "pcb/res/Pasted image 20261130212637.png",
+    "pcb/res",
+    "docs/PCB design summary.md",
+    "README.md",
+    "docs/Workshop updates.md",
+    "docs/Programming and electronics.md",
+    "docs/Team logistics - Project management.md",
+    "docs/Basic challenge info and updates.md",
+    "docs/Mechanical design and notes.md",
+    "docs/zoom/Meeting 3 - AI.md",
+    "docs/zoom/Meeting 2 - AI.md",
+    "docs/zoom/Meeting 1 - AI.md",
     "docs/res/Pasted image 20261122162003.png",
     "docs/res/Pasted image 20261122161941.png",
     "docs/res/Pasted image 20261122161440.png",
@@ -211,30 +231,12 @@
     "docs/res/IMG_0407 2.jpg",
     "docs/res/IMG_0407 1.jpg",
     "docs/res/IMG_0406.jpg",
-    "docs/res/IMG_0406 1.jpg",
-    "docs/res/Pasted image 20261124153941.png",
-    "docs/Team logistics - Project management.md",
-    "docs/Programming and electronics.md",
-    "docs/res/Pasted image 20261122014430.png",
-    "docs/PCB Design.md",
-    "docs/Mechanical design and notes.md",
-    "docs/Workshop updates.md",
-    "README.md",
     "docs/Programming and electronics.html",
     "res/theme/neobeam-ahe.css~",
     "res/theme/neobeam-ahe.css",
     "docs/Slides - on the go workshop 2.pdf",
     "res/theme/neobeam.css",
     "models/Tensegrety-casuals-v1.step",
-    "docs/Team logistics - Project management.html",
-    "docs/Basic challenge info and updates.md",
-    "docs/zoom/Meeting 3 - AI.md",
-    "docs/zoom/Meeting 2 - AI.md",
-    "docs/zoom/Meeting 1 - AI.md",
-    "docs/zoom",
-    "models/Readme.md",
-    "res/theme/beamer.css",
-    "res/theme",
     "models/solidworks/Readme.md"
   ]
 }

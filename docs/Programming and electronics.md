@@ -14,8 +14,9 @@ Team Casuals |  Hasith Perera
 - Populated a single PCB with the Nano and the motor controller
 	- Nano starts heating up
 	- 3v3: measured at 2.x V
-	- Possible faulty board
+	- Possible faulty board - this needs to be replaced
 - Checked PCB for any stray voltages 
+- Need to test all the Arduino before soldering
 ---
 
 ## 11-Nov
@@ -191,7 +192,7 @@ Team Casuals |  Hasith Perera
 
 - [x] Basic data read ✅ 2026-11-16
 - [ ] Avg and data send 
-- [ ] Data request packet
+- [x] Data request packet ✅ 2026-11-30
 
 ---
 # Current sensor 

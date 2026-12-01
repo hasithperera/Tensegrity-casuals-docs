@@ -1,39 +1,30 @@
-# Tensegrity-casuals-docs
+# Tensegrity team Casuals - Documentation 
 
-Documentation for the Clemson Tensegrity challenge team **Casuals**
+This is complete  documentation for the Clemson Tensegrity challenge team **Casuals**. Members Hasith Perera, Justin Hsu and David Niemczura.
+
+![](res/Pasted%20image%2020261130213857.png)
 
 
-## How to setup
+## Navigation 
 
-1. Install [Obsidian-md](https://obsidian.md/) or any other editor program you prefer
-	- obsidian is cross platform and is the preferred way to contribute to these docs
-2. Clone the git repository: `git clone git@github.com:hasithperera/Tensegrity-casuals-docs.git`
-3. To get write access to the repo contact the admin and you need to add an ssh key to your account - I can help with these (please ask next meeting)
-4. Modify and commit your changes as needed
-	- Be as descriptive as possible to make others understand the impact
+1. [Getting started](Getting%20started.md) - Setting up Git and Obsidian
+2. [Basic challenge info and updates](docs/Basic%20challenge%20info%20and%20updates.md)
+3. Individual updates
+	1. [Mechanical design and notes](docs/Mechanical%20design%20and%20notes.md)
+		- [STL files](https://www.thingiverse.com/thing:7436112)
+	2. [PCB design summary](docs/PCB%20design%20summary.md)
+		- [Fusion design files](pcb/Readme.md)
+	3. [Programming and electronics](docs/Programming%20and%20electronics.md)
+		- [Control system: Git repo](https://github.com/hasithperera/tensegrity-ahe)
+	4. [Team logistics - Project management](docs/Team%20logistics%20-%20Project%20management.md)
+4. [Workshop updates](docs/Workshop%20updates.md) - Slides presented during checkins
+5. Other
+	1. [Zoom summary](./docs/zoom/)
+	2. [Strut model](models/Readme.md)
+	3. [Testing and Demo videos](https://www.youtube.com/watch?v=c6-7Mlk5n-U&list=PLKOyJpH8kzog)
 
-## Basics
-
-- Keep all binary files inside `res`
-- Use basic Markdown and LaTeX syntax as needed
-- Open the `source control view` for easy git actions
-
----
-## Basic markdown sytax
-
-```
-# Header 1 - Title
-## Header 2 - sub title
-### Header 3
-
-Image set to background right/left contain - to fit in slides nicely 
-
- ![bg right contain](path to image) 
-```
-
- for more details look [here ](https://www.markdownguide.org/basic-syntax/)
 ----
-## To-do task list (auto-populated)
+## To-do task list (auto-populated only on Obsidian)
 
 ```tasks
 # Only tasks that are not done, that is, which begin like this (but without the quotes):
