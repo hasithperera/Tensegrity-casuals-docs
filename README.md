@@ -23,7 +23,8 @@ This is complete  documentation for the Clemson Tensegrity challenge team **Casu
 	1. [Zoom summary](./docs/zoom/)
 	2. [Strut model](models/Readme.md)
 	3. [Testing and Demo videos](https://www.youtube.com/watch?v=c6-7Mlk5n-U&list=PLKOyJpH8kzog)
-
+	4. [Final Report - PDF](docs/res/Tensegrity%20Robot%20Competition-Final%20Report.pdf)
+	5. Final Presentation  
 ----
 ## To-do task list (auto-populated only on Obsidian)
 
