@@ -454,3 +454,9 @@ end
 | 82, 83                | Potential PLA experiment (all other struts off)        |
 
 ---
+## MQTT plotting
+
+- Added MQTT JSON repackaging of data via python to make real time plotting 
+- Image shows configuration that needs to be set in order to plot the data
+
+![bg contain right](res/Pasted%20image%2020261203232019.png)
